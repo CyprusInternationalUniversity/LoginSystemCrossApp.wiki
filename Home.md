@@ -1,4 +1,4 @@
-It is a cross platform application build using React Native and Expo. App consumes Loopback API for providing Login and Registration functionality. Any time if there is new sign up, the details such as email and password are safed in the MongoDB via loopback API.
+It is a cross platform application build using React Native and Expo. App consumes Loopback API for providing Login and Registration functionality. Any time if there is new sign up, the details such as email and password are securely stored in the MongoDB via Loopback API.
  
 Please see below links to learn more about Technologies Used:
 
