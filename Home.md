@@ -9,5 +9,6 @@ Page Contents:
 * [Native Base](https://nativebase.io/)
 * [Redux](https://redux.js.org/)
 * [Loopback API](https://github.com/CyprusInternationalUniversity/loginSystemServer/wiki)
+* [Fetch API](https://github.com/CyprusInternationalUniversity/LoginSystemCrossApp/wiki/Fetch-API)
 * [ScreenShots](https://github.com/CyprusInternationalUniversity/LoginSystemCrossApp/wiki/Screenshots)
 
